@@ -35,23 +35,53 @@ function abrirSeccion(seccion) {
 
     if (seccion === "personajes") {
 
-        titulo = "👤 PERSONAJES";
+    titulo = "👤 PERSONAJES";
 
-        texto = `
-            <p>
-                Aquí encontrarás información sobre los
-                personajes de Free Fire.
-            </p>
+    texto = `
+        <div class="personaje-prueba">
 
-            <br>
+            <h3>Personajes de Free Fire</h3>
 
             <p>
-                Próximamente añadiremos todos los personajes,
-                sus habilidades, historias y recomendaciones
-                para utilizarlos.
+                Aquí estarán todos los personajes disponibles
+                y podrás consultar su información.
             </p>
-        `;
-    }
+
+            <div class="personaje-card">
+
+                <h3>PERSONAJE DE PRUEBA</h3>
+
+                <p>
+                    🔥 Esta es una ficha de prueba.
+                </p>
+
+                <p>
+                    <strong>Habilidad:</strong>
+                    Próximamente.
+                </p>
+
+                <p>
+                    <strong>Tipo:</strong>
+                    Activa / Pasiva.
+                </p>
+
+                <p>
+                    <strong>Historia:</strong>
+                    Próximamente agregaremos la historia
+                    del personaje.
+                </p>
+
+                <p>
+                    <strong>¿Cómo utilizarlo?</strong>
+                    Aquí colocaremos recomendaciones
+                    para aprovechar su habilidad.
+                </p>
+
+            </div>
+
+        </div>
+    `;
+}
 
 
     // ==========================================
