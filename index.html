@@ -1,1 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
 
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FF ZONE 0.00.01</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            <span>FF</span> ZONE
+        </div>
+
+        <div class="version">
+            v0.00.01
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="tag">
+                    LA ENCICLOPEDIA DE FREE FIRE
+                </p>
+
+                <h1>
+                    BIENVENIDO A
+                    <span>FF ZONE</span>
+                </h1>
+
+                <p class="description">
+                    Personajes, mascotas, armas, objetos,
+                    mapas e historia de Free Fire.
+                </p>
+
+                <button onclick="explorar()">
+                    EXPLORAR FF ZONE
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section id="secciones" class="secciones">
+
+            <div class="section-title">
+
+                <p>EXPLORA</p>
+
+                <h2>FF ZONE</h2>
+
+            </div>
+
+
+            <div class="grid">
+
+
+                <article class="card" onclick="abrirSeccion('personajes')">
+
+                    <div class="icon">👤</div>
+
+                    <h3>PERSONAJES</h3>
+
+                    <p>
+                        Habilidades, historias y recomendaciones.
+                    </p>
+
+                </article>
+
+
+                <article class="card" onclick="abrirSeccion('mascotas')">
+
+                    <div class="icon">🐾</div>
+
+                    <h3>MASCOTAS</h3>
+
+                    <p>
+                        Habilidades y formas de utilizarlas.
+                    </p>
+
+                </article>
+
+
+                <article class="card" onclick="abrirSeccion('armas')">
+
+                    <div class="icon">🔫</div>
+
+                    <h3>ARMAS</h3>
+
+                    <p>
+                        Tipos de armas de Free Fire.
+                    </p>
+
+                </article>
+
+
+                <article class="card" onclick="abrirSeccion('objetos')">
+
+                    <div class="icon">🎒</div>
+
+                    <h3>OBJETOS</h3>
+
+                    <p>
+                        Munición, chalecos, cascos,
+                        hongos y más.
+                    </p>
+
+                </article>
+
+
+                <article class="card" onclick="abrirSeccion('mapas')">
+
+                    <div class="icon">🗺️</div>
+
+                    <h3>MAPAS</h3>
+
+                    <p>
+                        Conoce los mapas de Free Fire.
+                    </p>
+
+                </article>
+
+
+                <article class="card" onclick="abrirSeccion('historia')">
+
+                    <div class="icon">📖</div>
+
+                    <h3>HISTORIA</h3>
+
+                    <p>
+                        La historia y evolución de Free Fire.
+                    </p>
+
+                </article>
+
+
+                <article class="card" onclick="abrirSeccion('redes')">
+
+                    <div class="icon">🌐</div>
+
+                    <h3>MI RED SOCIAL</h3>
+
+                    <p>
+                        Encuentra mis redes y contenido.
+                    </p>
+
+                </article>
+
+
+                <article class="card" onclick="abrirSeccion('mensaje')">
+
+                    <div class="icon">💬</div>
+
+                    <h3>MENSAJE</h3>
+
+                    <p>
+                        No existen mancos,
+                        solo jugadores sin experiencia.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <section id="contenido" class="contenido">
+
+            <div class="contenido-box">
+
+                <button class="cerrar" onclick="cerrarSeccion()">
+                    ✕
+                </button>
+
+                <div id="contenido-dinamico"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-logo">
+            FF ZONE
+        </div>
+
+        <p>
+            Proyecto FF ZONE 0.00.01
+        </p>
+
+        <p>
+            © 2026 FF ZONE
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
