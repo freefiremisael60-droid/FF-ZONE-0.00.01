@@ -1,0 +1,419 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #08090d;
+    color: white;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+.header {
+    width: 100%;
+    padding: 20px 6%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(8, 9, 13, 0.96);
+
+    border-bottom: 1px solid #242731;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ffb000;
+}
+
+.version {
+    font-size: 13px;
+    color: #999;
+}
+
+
+/* =========================
+   PORTADA
+========================= */
+
+.hero {
+    min-height: 75vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 70px 6%;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 176, 0, 0.18),
+            transparent 45%
+        );
+}
+
+.hero-content {
+    max-width: 900px;
+    text-align: center;
+}
+
+.tag {
+    color: #ffb000;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 95px);
+
+    line-height: 0.95;
+
+    font-weight: 900;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #ffb000;
+}
+
+.description {
+    max-width: 650px;
+
+    margin: 30px auto;
+
+    color: #b9bbc3;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+.hero button {
+    border: none;
+
+    padding: 16px 30px;
+
+    background: #ffb000;
+
+    color: #111;
+
+    font-weight: 900;
+
+    font-size: 15px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.hero button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(255, 176, 0, 0.25);
+}
+
+
+/* =========================
+   SECCIONES
+========================= */
+
+.secciones {
+    width: min(1200px, 90%);
+
+    margin: auto;
+
+    padding: 70px 0;
+}
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+.section-title p {
+    color: #ffb000;
+
+    letter-spacing: 3px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.section-title h2 {
+    font-size: 42px;
+
+    margin-top: 8px;
+}
+
+
+/* =========================
+   CUADROS
+========================= */
+
+.grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+.card {
+    background: #111318;
+
+    border: 1px solid #242731;
+
+    border-radius: 15px;
+
+    padding: 30px;
+
+    min-height: 190px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s,
+        border-color 0.25s,
+        background 0.25s;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    border-color: #ffb000;
+
+    background: #15171e;
+}
+
+.icon {
+    font-size: 38px;
+
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 22px;
+
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #9da0a9;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.contenido {
+    display: none;
+
+    width: min(1000px, 90%);
+
+    margin: 30px auto 80px;
+}
+
+.contenido.activo {
+    display: block;
+}
+
+.contenido-box {
+    position: relative;
+
+    background: #111318;
+
+    border: 1px solid #ffb000;
+
+    border-radius: 15px;
+
+    padding: 50px 35px;
+}
+
+.cerrar {
+    position: absolute;
+
+    right: 20px;
+
+    top: 20px;
+
+    background: transparent;
+
+    border: none;
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+.contenido-box h2 {
+    color: #ffb000;
+
+    margin-bottom: 20px;
+}
+
+.contenido-box p {
+    color: #c4c6cc;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 50px 20px;
+
+    border-top: 1px solid #242731;
+
+    color: #777;
+}
+
+.footer-logo {
+    color: white;
+
+    font-weight: 900;
+
+    font-size: 24px;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 650px) {
+
+    .header {
+        padding: 17px 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero {
+        min-height: 70vh;
+
+        padding: 50px 5%;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .secciones {
+        width: 92%;
+    }
+
+    .grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 10px;
+    }
+
+    .card {
+        padding: 20px 15px;
+
+        min-height: 170px;
+    }
+
+    .icon {
+        font-size: 30px;
+    }
+
+    .card h3 {
+        font-size: 17px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+
+    .contenido-box {
+        padding: 45px 20px 25px;
+    }
+}
+
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (min-width: 651px)
+and (max-width: 1000px) {
+
+    .grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+/* =========================
+   PANTALLAS GRANDES
+========================= */
+
+@media (min-width: 1400px) {
+
+    .grid {
+        gap: 25px;
+    }
+
+    .card {
+        min-height: 220px;
+    }
+}
